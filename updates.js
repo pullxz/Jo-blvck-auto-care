@@ -1,12 +1,5 @@
-/*
- * JO-BLVCK AUTO CARE — News and Updates
- * Add, edit, or remove entries in this array. Each entry needs a text field.
- * Optional fields: image (repo filename), video (YouTube URL), link, Website.
- * Both string-only entries and object entries are supported.
- */
 window.JB_UPDATES = [
-  // "Workshop update: Add your announcement here.",
-  // { text: "New service announcement.", image: "gallery-detailing.jpg" },
-  // { text: "Watch our repair demonstration.", video: "https://youtu.be/XXXXXXXXXXX" },
-  // { text: "Read the full announcement.", link: "https://example.com/news", Website: "https://example.com" }
+  {
+    text: "CUSTOMER SERVICE RESPONSE NOTICE\n\nThank you for contacting JO-BLVCK AUTO CARE.\n\nOur team may sometimes be attending to vehicle repairs or assisting other customers. Because of this, we may not be able to respond to WhatsApp messages immediately.\n\nIf you have sent us a message and have not received a response within 2-5 minutes, kindly try contacting us again.\n\nFor urgent enquiries, please use the Call or WhatsApp options available on our website.\n\nWe appreciate your patience and understanding. Your vehicle matters to us!"
+  }
 ];
